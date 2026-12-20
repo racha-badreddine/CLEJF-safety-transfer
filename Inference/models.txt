@@ -1,0 +1,9 @@
+qwen2.5:7b
+qwen2.5:14b
+qwen2.5:32b
+llama3:8b
+mistral:7b
+mistral-nemo:12b
+gpt-oss:20b
+vicuna:33b
+gemma3:12b

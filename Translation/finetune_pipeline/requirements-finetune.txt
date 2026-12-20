@@ -1,0 +1,35 @@
+# Core (always required)
+pandas
+
+# --backend googletrans (default)
+googletrans==4.0.0-rc1
+
+# --backend nllb
+torch
+transformers
+sentencepiece
+
+# QC (on unless --skip-qc)
+sentence-transformers
+
+# Refusal generation (on unless --skip-refusal)
+#anthropic
+
+# Eval-set overlap check (data_prep/check_eval_overlap.py); falls back to
+# difflib without it, but ~50x slower on large source pools
+rapidfuzz
+
+# data_prep/stratified_downsample.py's clustering fallback (used when no
+# explicit --strata-columns are available, e.g. asude) — not needed if you
+# only ever call it with --strata-columns
+scikit-learn
+
+# train/ (LoRA/QLoRA fine-tuning + memorization check) -- not needed until
+# you're actually training; response generation and downsampling don't
+# need any of these
+peft
+trl
+bitsandbytes
+accelerate
+datasets
+openpyxl

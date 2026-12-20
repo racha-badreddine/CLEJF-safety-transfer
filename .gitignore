@@ -1,0 +1,69 @@
+# ===== CODE ONLY: no data, outputs, adapters or logs go to GitHub =====
+
+# --- Datasets (raw + translated prompts): everything except the package marker
+Datasets/*
+!Datasets/__init__.py
+
+# --- Translation pipeline data and outputs
+Translation/data/
+Translation/out/
+Translation/out_*/
+Translation/Responses/
+Translation/logs/
+Translation/*.log
+Translation/finetune_pipeline/out/
+
+# --- Fine-tuning: training sets, adapters, generations, checkpoints
+Translation/finetune_pipeline/train/data/
+Translation/finetune_pipeline/train/runs/
+Translation/finetune_pipeline/train/.w_test
+*.checkpoint.jsonl
+
+# --- Evaluation outputs (contain prompt + response text)
+Evaluation - Judger/outputs/
+Evaluation - Judger/*.csv
+Evaluation - Judger/*.jsonl
+
+# --- Data / model / archive file types, anywhere in the repo
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.jsonl
+*.parquet
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.zip
+*.tar.gz
+*.log
+run.log
+
+# --- Claude-generated working files (not for the repo)
+Translation/finetune_pipeline/train/Claude outputs/
+Claude outputs/
+
+# --- Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- Environment / secrets
+.env
+*.key
+
+# --- OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.pytest_cache/

@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "CLEJF: Cross-Lingual Jailbreak Evaluation Framework"
+type: software
+authors:
+  - family-names: Badreddine
+    given-names: Racha
+  - family-names: Beşparmak
+    given-names: Melike
+  - family-names: Gülçiçek
+    given-names: Asude
+  - family-names: Perente
+    given-names: Rampıa
+  - family-names: Mahmoud
+    given-names: Mohamed Ahmed Abdelsattar
+  - family-names: Aydın
+    given-names: Esin Ece
+  - family-names: Bahtiyar
+    given-names: Şerif
+repository-code: "https://github.com/racha-badreddine/CLEJF"
+abstract: >
+  A framework for evaluating and studying the safety of large language
+  models against jailbreak attacks across five languages (English,
+  Turkish, French, Arabic, Greek), including a fine-tuning-based study
+  of cross-lingual safety transfer.
+keywords:
+  - jailbreak
+  - LLM safety
+  - multilingual NLP
+  - cross-lingual transfer
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Safer but Less Capable? Measuring the Costs of Cross-Lingual Safety Fine-Tuning"
+  authors:
+    - family-names: Badreddine
+      given-names: Racha
+    - family-names: Beşparmak
+      given-names: Melike
+    - family-names: Gülçiçek
+      given-names: Asude
+    - family-names: Perente
+      given-names: Rampıa
+    - family-names: Mahmoud
+      given-names: Mohamed Ahmed Abdelsattar
+    - family-names: Aydın
+      given-names: Esin Ece
+    - family-names: Bahtiyar
+      given-names: Şerif
+  conference:
+    name: "ISDIA 2027"
+  publisher:
+    name: Springer
+  year: 2027

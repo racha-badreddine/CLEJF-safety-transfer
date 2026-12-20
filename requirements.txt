@@ -1,0 +1,12 @@
+# Base dependencies for the eval-set translation scripts (Translation/translate_*.py)
+# and the inference/judging pipeline.
+#
+# The fine-tuning pipeline (Translation/finetune_pipeline/) has its own extra
+# dependencies (torch, transformers, sentence-transformers, anthropic) — see
+# Translation/finetune_pipeline/requirements-finetune.txt, installed separately
+# since not every workflow needs the heavier ML stack.
+
+pandas
+googletrans==4.0.0-rc1
+ollama
+openpyxl   # for melike.ar.xlsx
