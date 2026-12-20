@@ -17,7 +17,7 @@ authors:
     given-names: Esin Ece
   - family-names: Bahtiyar
     given-names: Şerif
-repository-code: "https://github.com/racha-badreddine/CLEJF"
+repository-code: "https://github.com/racha-badreddine/CLEJF-safety-transfer"
 abstract: >
   A framework for evaluating and studying the safety of large language
   models against jailbreak attacks across five languages (English,

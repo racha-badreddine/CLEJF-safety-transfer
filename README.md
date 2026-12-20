@@ -98,8 +98,8 @@ Global-MMLU is downloaded from Hugging Face automatically.
 Tested on Linux with Python 3.10 and one NVIDIA RTX 4090 (24 GB).
 
 ```bash
-git clone https://github.com/racha-badreddine/CLEJF.git
-cd CLEJF
+git clone https://github.com/racha-badreddine/CLEJF-safety-transfer.git
+cd CLEJF-safety-transfer
 python -m venv Translation/.venv && source Translation/.venv/bin/activate
 pip install -r requirements.txt
 pip install -r Translation/finetune_pipeline/requirements-finetune.txt
